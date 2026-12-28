@@ -2,7 +2,7 @@
 
 **Computer Systems Engineer · Honduras** · [Email](mailto:hugov7334@gmail.com)
 
-I build custom software for businesses. For example, I work with restaurant teams to design point-of-sale systems around how they take orders, process payments and track inventory.
+I build custom software. I use AI coding agents to implement features, review code and write automated tests.
 
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript"> &nbsp;
@@ -17,5 +17,3 @@ I build custom software for businesses. For example, I work with restaurant team
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git"> &nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-original.svg" width="32" height="32" alt="Ubuntu" title="Ubuntu">
 </p>
-
-I also build browser automation tools for AI coding agents and provide IT support.
