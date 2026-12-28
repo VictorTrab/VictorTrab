@@ -2,13 +2,20 @@
 
 **Computer Systems Engineer · Honduras** · [Email](mailto:hugov7334@gmail.com)
 
-I build point-of-sale and water billing software. I work with users to understand how they handle orders, payments and inventory, then turn those workflows into business rules and automated tests.
+I build custom software for businesses. For example, I work with restaurant teams to design point-of-sale systems around how they take orders, process payments and track inventory.
 
-| Area | Skills & tools |
-| --- | --- |
-| Web development | TypeScript, React, Tailwind CSS, Hono, REST APIs |
-| Data | SQL, relational data modeling, PostgreSQL, SQLite, Cloudflare D1 |
-| Testing & automation | Vitest, Playwright, browser automation with MCP and AI coding agents |
-| Deployment & support | Git, GitHub, Cloudflare Workers, Wrangler, production troubleshooting |
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript"> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="32" height="32" alt="React" title="React"> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS"> &nbsp;
+  <img src="https://cdn.simpleicons.org/hono/E36002" width="32" height="32" alt="Hono" title="Hono"> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL"> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite"> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" width="32" height="32" alt="Cloudflare" title="Cloudflare"> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitest/vitest-original.svg" width="32" height="32" alt="Vitest" title="Vitest"> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" width="32" height="32" alt="Playwright" title="Playwright"> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git"> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-original.svg" width="32" height="32" alt="Ubuntu" title="Ubuntu">
+</p>
 
-I also support Windows workstations, printers and local networks, and help users recover data from backups.
+I also build browser automation tools for AI coding agents and provide IT support.
